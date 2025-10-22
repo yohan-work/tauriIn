@@ -1,0 +1,25 @@
+{
+  "productName": "tauriIn",
+  "version": "0.0.1",
+  "identifier": "com.tauri.tauriIn",
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeDevCommand": "npm --prefix ../app run dev",
+    "devUrl": "http://localhost:3000",
+    "frontendDist": "../app/out"
+  },
+  "app": {
+    "windows": [
+      {
+        "fullscreen": false,
+        "height": 700,
+        "resizable": true,
+        "title": "Tauri + Next.js App",
+        "width": 1200
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}

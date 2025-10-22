@@ -1,0 +1,11 @@
+npm warn exec The following package was not found and will be installed: create-tauri-app@4.6.2
+
+> npx
+> create-tauri-app --project-name tauriIn --package-manager npm --typescript true
+
+[1m[31merror[0m: IO error: not a terminal: not a terminal
+npm error code 1
+npm error path /Users/yohanchoi/Documents/project/tauriIn
+npm error command failed
+npm error command sh -c create-tauri-app --project-name tauriIn --package-manager npm --typescript true
+npm error A complete log of this run can be found in: /Users/yohanchoi/.npm/_logs/2025-10-22T00_25_09_222Z-debug-0.log
